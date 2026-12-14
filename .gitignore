@@ -1,0 +1,12 @@
+# Composer dependencies
+admin/vendor/
+
+# Environment & local config overrides
+.env
+*.local.php
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
