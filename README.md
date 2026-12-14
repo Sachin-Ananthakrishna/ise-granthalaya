@@ -4,16 +4,14 @@
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap_4.4.1-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
-![TCPDF](https://img.shields.io/badge/PDF_Reports-TCPDF-E34F26?style=for-the-badge)
-![PhpSpreadsheet](https://img.shields.io/badge/Excel_Import-PhpSpreadsheet-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Active_Departmental_Use-brightgreen?style=for-the-badge)
-![NAAC](https://img.shields.io/badge/NAAC_Inspection-Supported-blue?style=for-the-badge)
+![TCPDF](https://img.shields.io/badge/TCPDF-E34F26?style=for-the-badge)
+![PhpSpreadsheet](https://img.shields.io/badge/PhpSpreadsheet-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
 ---
 
 ## What the Project Does
 
-**MITE Granthalaya** is a full-stack web application built to digitize and manage departmental library operations for the Department of Information Science & Engineering (ISE), MITE. It centralizes book inventory, student and admin accounts, book issuing and returns, due-date tracking, automated overdue fine calculation, bulk Excel imports, and PDF report generation in one place.
+**MITE Granthalaya** is a full-stack web application built to digitize and manage departmental library operations for the Department of Information Science & Engineering (ISE), Mangalore Institute of Technology and Engineering. It centralizes book inventory, student and admin accounts, book issuing and returns, due-date tracking, automated overdue fine calculation, bulk Excel imports and PDF report generation in one place.
 
 ---
 
