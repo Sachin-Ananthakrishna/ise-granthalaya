@@ -140,20 +140,6 @@ Granthalaya/
 
 ---
 
-## Who Maintains and Contributes
+## Who Maintains
 
 This project is developed and maintained by **Sachin Ananthakrishna** ([@Sachin-Ananthakrishna](https://github.com/Sachin-Ananthakrishna)).
-
-### Contributing
-Contributions, bug reports, and feature suggestions are welcome!
-
-1. **Fork** the repository.
-2. **Create a feature branch:**
-   ```bash
-   git checkout -b feature/your-feature-name
-   ```
-3. **Commit your changes** with clear, descriptive messages:
-   ```bash
-   git commit -m "Add: brief description of your change"
-   ```
-4. **Push** to your fork and **open a Pull Request** describing what was changed and why.
