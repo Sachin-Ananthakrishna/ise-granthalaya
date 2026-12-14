@@ -1,6 +1,29 @@
 # MITE Granthalaya — Departmental Library Management System
 
-A full-stack web application built to digitize and streamline departmental library operations at the Department of Information Science & Engineering (ISE), MITE. The system manages book inventory, student/admin accounts, book issuing and returns, due-date tracking, automated fine calculation, bulk Excel imports, and PDF reporting — actively used by the department and supporting **NAAC inspection** documentation.
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap_4.4.1-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
+![TCPDF](https://img.shields.io/badge/PDF_Reports-TCPDF-E34F26?style=for-the-badge)
+![PhpSpreadsheet](https://img.shields.io/badge/Excel_Import-PhpSpreadsheet-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Active_Departmental_Use-brightgreen?style=for-the-badge)
+![NAAC](https://img.shields.io/badge/NAAC_Inspection-Supported-blue?style=for-the-badge)
+
+---
+
+## What the Project Does
+
+**MITE Granthalaya** is a full-stack web application built to digitize and manage departmental library operations for the Department of Information Science & Engineering (ISE), MITE. It centralizes book inventory, student and admin accounts, book issuing and returns, due-date tracking, automated overdue fine calculation, bulk Excel imports, and PDF report generation in one place.
+
+---
+
+## Why the Project Is Useful
+
+- **Replaces Manual Registers:** Digitizes physical library ledgers into a searchable, structured MySQL database.
+- **NAAC Inspection Ready:** Generates clean, formatted PDF reports of the complete book catalog and issue/return history for institutional audits and **NAAC accreditation** reviews.
+- **Automated Fine & Due Tracking:** Automatically tracks expected vs. actual return dates and calculates overdue fines (`₹2/day`) without manual effort.
+- **Fast Catalog Onboarding:** Supports bulk `.xlsx`/`.xls` spreadsheet imports that automatically create missing authors, publishers, and sources.
+- **Role-Based Access Control:** Separates student self-service portals from administrative catalog, circulation, and reporting controls.
 
 ---
 
@@ -115,3 +138,24 @@ Granthalaya/
    - Place the project folder in your web server root (e.g., `htdocs/Granthalaya` for XAMPP).
    - Start Apache and MySQL, then open `http://localhost/Granthalaya/` in your browser.
    - Access the Admin Portal at `http://localhost/Granthalaya/admin/indexad.php`.
+
+
+---
+
+## Who Maintains and Contributes
+
+This project is developed and maintained by **Sachin Ananthakrishna** ([@Sachin-Ananthakrishna](https://github.com/Sachin-Ananthakrishna)).
+
+### Contributing
+Contributions, bug reports, and feature suggestions are welcome!
+
+1. **Fork** the repository.
+2. **Create a feature branch:**
+   ```bash
+   git checkout -b feature/your-feature-name
+   ```
+3. **Commit your changes** with clear, descriptive messages:
+   ```bash
+   git commit -m "Add: brief description of your change"
+   ```
+4. **Push** to your fork and **open a Pull Request** describing what was changed and why.
